@@ -1,3 +1,4 @@
+// Version: 1.0.1 - Triggering Vercel deployment update
 import type { Metadata } from 'next'
 import { Inter, Noto_Sans_KR } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
