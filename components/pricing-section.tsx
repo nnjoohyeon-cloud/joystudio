@@ -41,11 +41,10 @@ function PricingCard({ pkg, index }: { pkg: typeof packages[0]; index: number })
   return (
     <div
       ref={ref}
-      className={`relative flex flex-col rounded-2xl border p-8 transition-all duration-700 ease-out ${
-        pkg.highlighted
+      className={`relative flex flex-col rounded-2xl border p-8 transition-all duration-700 ease-out ${pkg.highlighted
           ? "border-primary bg-primary/5 shadow-xl shadow-primary/10"
           : "border-border bg-card hover:border-primary/20"
-      } ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}
+        } ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}
       style={{ transitionDelay: `${index * 150}ms` }}
     >
       {pkg.highlighted && (
@@ -67,12 +66,13 @@ function PricingCard({ pkg, index }: { pkg: typeof packages[0]; index: number })
       </ul>
 
       <a
-        href="#contact"
-        className={`mt-8 inline-flex items-center justify-center rounded-xl px-6 py-3.5 text-sm font-bold transition-all ${
-          pkg.highlighted
+        href="https://forms.gle/EpYZr1ut2WvG3Pc89"
+        target="_blank"
+        rel="noopener noreferrer"
+        className={`mt-8 inline-flex items-center justify-center rounded-xl px-6 py-3.5 text-sm font-bold transition-all ${pkg.highlighted
             ? "bg-primary text-primary-foreground hover:opacity-90"
             : "bg-secondary text-secondary-foreground hover:bg-secondary/80"
-        }`}
+          }`}
       >
         문의하기
       </a>
@@ -88,9 +88,8 @@ export function PricingSection() {
       <div className="mx-auto max-w-6xl">
         <div
           ref={titleRef}
-          className={`mb-16 text-center transition-all duration-700 ease-out ${
-            titleVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
-          }`}
+          className={`mb-16 text-center transition-all duration-700 ease-out ${titleVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+            }`}
         >
           <p className="text-sm font-semibold tracking-widest uppercase text-primary mb-3">
             Packages

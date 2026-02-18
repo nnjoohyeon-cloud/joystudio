@@ -5,7 +5,7 @@ import { Menu, X } from "lucide-react"
 
 const navLinks = [
   { label: "서비스", href: "#services" },
-  { label: "레퍼��스", href: "#proof" },
+  { label: "레퍼런스", href: "#proof" },
   { label: "프로세스", href: "#process" },
   { label: "문의하기", href: "#contact" },
 ]
@@ -34,7 +34,9 @@ export function Navbar() {
           ))}
           <li>
             <a
-              href="#contact"
+              href="https://forms.gle/EpYZr1ut2WvG3Pc89"
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center rounded-lg bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90"
             >
               상담 문의
@@ -69,7 +71,9 @@ export function Navbar() {
             ))}
             <li>
               <a
-                href="#contact"
+                href="https://forms.gle/EpYZr1ut2WvG3Pc89"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex items-center rounded-lg bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90"
                 onClick={() => setIsOpen(false)}
               >

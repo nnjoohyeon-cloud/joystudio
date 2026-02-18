@@ -13,9 +13,8 @@ export function HeroSection() {
 
       <div
         ref={ref}
-        className={`relative mx-auto max-w-4xl text-center transition-all duration-1000 ease-out ${
-          isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
-        }`}
+        className={`relative mx-auto max-w-4xl text-center transition-all duration-1000 ease-out ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+          }`}
       >
         <p className="mb-6 text-sm font-semibold tracking-widest uppercase text-primary">
           Wadiz PD 출신 기획자
@@ -35,7 +34,9 @@ export function HeroSection() {
 
         <div className="mt-10">
           <a
-            href="#contact"
+            href="https://forms.gle/EpYZr1ut2WvG3Pc89"
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-flex items-center gap-2 rounded-xl bg-primary px-8 py-4 text-base font-bold text-primary-foreground transition-all hover:opacity-90 hover:gap-3"
           >
             상담 문의하기
